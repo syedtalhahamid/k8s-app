@@ -7,7 +7,7 @@ pipeline {
     stages {
 
         stage('Checkout Code') {
-            steps { git url: 'https://github.com/<user>/flask-devops-pipeline.git', branch: 'master' }
+            steps { git url: 'https://github.com/syedtalhahamid/k8s-app.git', branch: 'master' }
         }
 
         stage('Terraform Apply') {
