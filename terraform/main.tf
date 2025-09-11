@@ -1,8 +1,8 @@
 provider "aws" { region = "us-east-1" }
 
 resource "aws_instance" "flask_app" {
-  ami           = "ami-0c02fb55956c7d316"
-  instance_type = "t2.medium"
+  ami           = "ami-0360c520857e3138f"
+  instance_type = "t3.medium"
   key_name      = "my-key"
   tags = { Name = "FlaskAppNode" }
 }
